@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<!--
+  ============================================================================
+  VORTEX WINDOW TINT — Livermore, CA
+  ONE-PAGE LANDING SITE
+  ----------------------------------------------------------------------------
+  HOW TO EDIT (plain English):
+   • Text on the page:  search this file for the words you want to change and
+                        type over them. That's it.
+   • Phone number:      it appears in a few places. Search for  626-426-2686
+                        and also  +16264262686  (the "tel:" links). Change both.
+   • Address:           search for  569 Leisure St  and update every match.
+   • Photos:            drop your images into the /images folder using the same
+                        file names (hero.jpg, gallery-1.jpg ... gallery-8.jpg,
+                        logo.png). No code changes needed.
+   • Hours / reviews / services: each section is clearly labelled with a
+                        "SECTION" comment banner. Edit the text inside it.
+   • Add a new page:    copy this file, rename it (e.g. services.html), edit the
+                        content, then add a link to it in the nav (search "NAVIGATION").
+  Colors & fonts live in styles.css (top of the file, under :root).
+  ============================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== SEO: title & description (shows in Google search results) ===== -->
+  <title>Vortex Window Tint | Ceramic Window Tinting & PPF in Livermore, CA</title>
+  <meta name="description" content="Vortex Window Tint in Livermore, CA — 4.9★ rated, woman-owned auto window tinting studio. Nano-ceramic tint, Tesla & EV specialists, paint protection film (PPF), lifetime warranty. Call (626) 426-2686." />
+  <meta name="theme-color" content="#0b0e11" />
+  <link rel="canonical" href="https://www.vortexwindowtint.com/" />
+
+  <!-- Social share preview (Facebook / iMessage / etc.) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Vortex Window Tint — Livermore, CA" />
+  <meta property="og:description" content="4.9★ woman-owned window tint & PPF studio in Livermore. Nano-ceramic tint, Tesla specialists, lifetime warranty." />
+  <meta property="og:image" content="images/hero.jpg" />
+
+  <link rel="icon" href="images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- ===== SEO: tells Google this is a local business (helps you show on Maps) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoBodyShop",
+    "name": "Vortex Window Tint",
+    "image": "images/hero.jpg",
+    "@id": "https://www.vortexwindowtint.com",
+    "url": "https://www.vortexwindowtint.com",
+    "telephone": "+1-626-426-2686",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "569 Leisure St",
+      "addressLocality": "Livermore",
+      "addressRegion": "CA",
+      "postalCode": "94551",
+      "addressCountry": "US"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 37.690, "longitude": -121.770 },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "88" },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "09:00", "closes": "17:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday"], "opens": "09:30", "closes": "20:00" }
+    ],
+    "sameAs": ["https://www.instagram.com/vortexwindowtinting"]
+  }
+  </script>
+</head>
+<body>
+
+<!-- ============================= HEADER / NAVIGATION ============================= -->
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Vortex Window Tint home">
+      <img src="images/logo.png" alt="Vortex Window Tint logo" class="brand-logo" />
+    </a>
+
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#gallery">Our Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:+16264262686" class="btn btn-call header-call">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z"/></svg>
+        <span>(626) 426-2686</span>
+      </a>
+    </div>
+
+    <!-- Mobile menu button -->
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <!-- Mobile dropdown menu -->
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="#services">Services</a>
+    <a href="#why">Why Us</a>
+    <a href="#gallery">Our Work</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#visit">Visit</a>
+    <a href="tel:+16264262686" class="btn btn-call">Call (626) 426-2686</a>
+  </nav>
+</header>
+
+<!-- ============================= HERO ============================= -->
+<section class="hero">
+  <img src="images/hero.jpg" alt="Freshly tinted vehicle at Vortex Window Tint studio in Livermore" class="hero-bg" />
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <div class="rating-pill">
+      <span class="stars" aria-hidden="true">★★★★★</span>
+      <span><strong>4.9</strong> · 88 Google reviews</span>
+    </div>
+
+    <h1 class="hero-title">Livermore's <span class="accent">5-Star</span> Window Tint &amp; Paint Protection Studio</h1>
+    <p class="hero-sub">
+      Nano-ceramic window tint, paint protection film, and Tesla &amp; EV specialists —
+      installed with precision and backed by a <strong>lifetime warranty</strong>.
+      Proudly woman-owned, right here in Livermore.
+    </p>
+
+    <div class="hero-cta">
+      <a href="tel:+16264262686" class="btn btn-call btn-lg">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z"/></svg>
+        Call to Book
+      </a>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=569%20Leisure%20St%2C%20Livermore%2C%20CA%2094551" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7m0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        Get Directions
+      </a>
+    </div>
+
+    <ul class="hero-trust">
+      <li>✔ Lifetime warranty</li>
+      <li>✔ Tesla &amp; EV specialists</li>
+      <li>✔ Fair, upfront pricing</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================= TRUST BAR ============================= -->
+<section class="trustbar">
+  <div class="container trustbar-inner">
+    <div class="trust-item"><span class="trust-num">4.9★</span><span class="trust-label">Google Rating</span></div>
+    <div class="trust-item"><span class="trust-num">88+</span><span class="trust-label">5-Star Reviews</span></div>
+    <div class="trust-item"><span class="trust-num">Lifetime</span><span class="trust-label">Film Warranty</span></div>
+    <div class="trust-item"><span class="trust-num">Woman</span><span class="trust-label">Owned &amp; Operated</span></div>
+  </div>
+</section>
+
+<!-- ============================= SERVICES ============================= -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">What We Do</p>
+      <h2>Services built to protect &amp; elevate your ride</h2>
+      <p class="section-lead">From heat-blocking ceramic tint to full paint protection, every install is done in-house with premium film.</p>
+    </div>
+
+    <div class="cards">
+      <!-- Service card -->
+      <article class="card">
+        <div class="card-icon">🌡️</div>
+        <h3>Nano-Ceramic Window Tint</h3>
+        <p>Top-tier heat &amp; UV rejection that keeps your cabin cool and your interior protected — without a dark, cheap look.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🚗</div>
+        <h3>Classic Window Tint</h3>
+        <p>Great-looking, budget-friendly tint for every window. Legal limits explained up front, clean lines guaranteed.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">⚡</div>
+        <h3>Tesla &amp; EV Specialists</h3>
+        <p>Model 3, Y, S, X, Cybertruck &amp; more. Precision-cut film and patterns dialed in for electric vehicles.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🛡️</div>
+        <h3>Paint Protection Film (PPF)</h3>
+        <p>Invisible, self-healing film that guards your paint from rock chips, scratches, and road rash.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🪟</div>
+        <h3>Windshield &amp; Sun Strips</h3>
+        <p>Ceramic windshield film and brow strips to cut glare and blistering front-seat heat.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">✨</div>
+        <h3>Full-Vehicle Packages</h3>
+        <p>Bundle tint + PPF for the best value. Tell us your car and how you drive — we'll build the right package.</p>
+      </article>
+    </div>
+
+    <div class="section-cta">
+      <a href="tel:+16264262686" class="btn btn-call btn-lg">Call for a Free Quote</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= WHY US ============================= -->
+<section class="section section-alt" id="why">
+  <div class="container why-grid">
+    <div class="why-copy">
+      <p class="eyebrow">Why Vortex</p>
+      <h2>Careful work, honest pricing, real warranty</h2>
+      <p class="section-lead">We're a small, woman-owned Livermore studio that treats every car like our own — and our reviews show it.</p>
+
+      <ul class="why-list">
+        <li><strong>Lifetime warranty</strong> on our premium films — no bubbling, no purple fade.</li>
+        <li><strong>Straight, fair pricing</strong> for everyone — no games, no surprises.</li>
+        <li><strong>Premium film only</strong> — real heat rejection and UV protection you can feel.</li>
+        <li><strong>Clean, detailed installs</strong> in a dust-controlled shop with a comfortable waiting area.</li>
+        <li><strong>Local &amp; trusted</strong> — 88+ five-star reviews from your Livermore neighbors.</li>
+      </ul>
+
+      <div class="why-cta">
+        <a href="tel:+16264262686" class="btn btn-call">Call (626) 426-2686</a>
+        <a href="https://www.instagram.com/vortexwindowtinting" target="_blank" rel="noopener" class="btn btn-ghost">See more on Instagram</a>
+      </div>
+    </div>
+
+    <div class="why-badge">
+      <div class="badge-inner">
+        <span class="badge-star">★</span>
+        <span class="badge-num">4.9</span>
+        <span class="badge-text">88 Google reviews</span>
+        <span class="badge-sub">Woman-owned · Livermore, CA</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= GALLERY / OUR WORK ============================= -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Our Work</p>
+      <h2>Recent installs from the shop</h2>
+      <p class="section-lead">A few of the cars that rolled out looking their best. See the latest on our Instagram.</p>
+    </div>
+
+    <!-- Drop your photos into /images with these exact names to replace the placeholders -->
+    <div class="gallery">
+      <figure class="g-item g-tall"><img loading="lazy" src="images/gallery-1.jpg" alt="White Tesla Model Y with fresh tint at Vortex" /></figure>
+      <figure class="g-item"><img loading="lazy" src="images/gallery-2.jpg" alt="Red Toyota Prius window tint" /></figure>
+      <figure class="g-item"><img loading="lazy" src="images/gallery-3.jpg" alt="Red Toyota Mirai tinted rear" /></figure>
+      <figure class="g-item g-tall"><img loading="lazy" src="images/gallery-4.jpg" alt="Blue Volvo XC90 window tint" /></figure>
+      <figure class="g-item"><img loading="lazy" src="images/gallery-5.jpg" alt="Orange Dodge Viper at Vortex Window Tint" /></figure>
+      <figure class="g-item"><img loading="lazy" src="images/gallery-6.jpg" alt="White Toyota Highlander tint install" /></figure>
+      <figure class="g-item"><img loading="lazy" src="images/gallery-7.jpg" alt="Cadillac Escalade IQ ceramic tint" /></figure>
+      <figure class="g-item"><img loading="lazy" src="images/gallery-8.jpg" alt="Tesla paint protection film detail" /></figure>
+    </div>
+
+    <div class="section-cta">
+      <a href="https://www.instagram.com/vortexwindowtinting" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2c2.7 0 3 0 4.1.1 1 .1 1.7.2 2.3.5.6.2 1.1.5 1.6 1s.8 1 1 1.6c.2.6.4 1.3.5 2.3.1 1.1.1 1.4.1 4.1s0 3-.1 4.1c-.1 1-.2 1.7-.5 2.3-.2.6-.5 1.1-1 1.6s-1 .8-1.6 1c-.6.2-1.3.4-2.3.5-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-1-.1-1.7-.2-2.3-.5-.6-.2-1.1-.5-1.6-1s-.8-1-1-1.6c-.2-.6-.4-1.3-.5-2.3C2 15 2 14.7 2 12s0-3 .1-4.1c.1-1 .2-1.7.5-2.3.2-.6.5-1.1 1-1.6s1-.8 1.6-1c.6-.2 1.3-.4 2.3-.5C9 2 9.3 2 12 2m0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10m0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4M17.8 6.2a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4"/></svg>
+        View More of Our Work
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= SERVICE AREA ============================= -->
+<section class="section" id="area">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Service Area</p>
+      <h2>Trusted across the Tri-Valley</h2>
+      <p class="section-lead">Drivers come to our Livermore shop from all over the East Bay — and we're the go-to tint partner for local dealerships and repair shops too.</p>
+    </div>
+
+    <div class="area-wrap">
+      <ul class="area-list">
+        <li>Dublin</li>
+        <li>Livermore</li>
+        <li>Pleasanton</li>
+        <li>Mountain House</li>
+        <li>Tracy</li>
+      </ul>
+
+      <div class="area-partners">
+        <span class="area-partners-ic">🤝</span>
+        <div>
+          <strong>Dealerships &amp; repair shops welcome.</strong>
+          <p>We partner with local dealers and auto shops for fast, high-quality tint and PPF on their inventory and customer vehicles. Ask about trade pricing.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-cta">
+      <a href="tel:+16264262686" class="btn btn-call btn-lg">Call to Book — (626) 426-2686</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= REVIEWS ============================= -->
+<section class="section section-alt" id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Reviews</p>
+      <h2>Rated 4.9★ by 88 happy customers</h2>
+      <p class="section-lead">Real reviews from our Google Business Profile.</p>
+    </div>
+
+    <div class="reviews">
+      <!-- Review card -->
+      <blockquote class="review">
+        <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>"I keep going back to Vortex — I've taken both of my cars here and every time it's been a great experience. Paulina is amazing: great communication and punctuality. No stress, just solid work. Definitely my go-to for tint."</p>
+        <cite>— Valentina B.</cite>
+      </blockquote>
+
+      <blockquote class="review">
+        <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>"Super happy with my window tint! The shop was professional, fast, and friendly, and the quality of the work is top-notch. My car stays cooler and looks amazing. Good price — highly recommend!"</p>
+        <cite>— Jonathan C.</cite>
+      </blockquote>
+
+      <blockquote class="review">
+        <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>"Excellent service from start to finish! Their dedication, professionalism, and attention to detail truly stand out. The tint turned out perfectly and exceeded my expectations. I'll definitely be coming back."</p>
+        <cite>— Castillo P.</cite>
+      </blockquote>
+
+      <blockquote class="review">
+        <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>"Fast service, good customer service, and a job well done on my ceramic tint. Highly recommend — extraordinary service and a good price as well!"</p>
+        <cite>— Google Reviewer</cite>
+      </blockquote>
+    </div>
+
+    <div class="section-cta">
+      <a href="https://share.google/CeXKyrzGJwSdPgtV9" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Read all 88 reviews on Google</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= VISIT / LOCATION / HOURS ============================= -->
+<section class="section" id="visit">
+  <div class="container visit-grid">
+    <div class="visit-info">
+      <p class="eyebrow">Visit the Shop</p>
+      <h2>Book your tint in Livermore</h2>
+
+      <div class="info-row">
+        <span class="info-ic">📍</span>
+        <div>
+          <strong>569 Leisure St</strong><br />Livermore, CA 94551
+          <div class="info-links">
+            <a href="https://www.google.com/maps/dir/?api=1&destination=569%20Leisure%20St%2C%20Livermore%2C%20CA%2094551" target="_blank" rel="noopener">Get directions →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-row">
+        <span class="info-ic">📞</span>
+        <div>
+          <a href="tel:+16264262686" class="info-phone">(626) 426-2686</a>
+          <div class="info-sub">Tap to call — fastest way to book</div>
+        </div>
+      </div>
+
+      <div class="info-row">
+        <span class="info-ic">🕘</span>
+        <div>
+          <table class="hours">
+            <tr><td>Monday</td><td>9:00 AM – 5:00 PM</td></tr>
+            <tr><td>Tuesday</td><td>9:00 AM – 8:00 PM</td></tr>
+            <tr><td>Wednesday</td><td>9:00 AM – 8:00 PM</td></tr>
+            <tr><td>Thursday</td><td>9:00 AM – 8:00 PM</td></tr>
+            <tr><td>Friday</td><td>9:00 AM – 8:00 PM</td></tr>
+            <tr><td>Saturday</td><td>9:30 AM – 8:00 PM</td></tr>
+            <tr><td>Sunday</td><td>9:30 AM – 8:00 PM</td></tr>
+          </table>
+        </div>
+      </div>
+
+      <div class="visit-cta">
+        <a href="tel:+16264262686" class="btn btn-call btn-lg">Call to Book</a>
+        <a href="https://www.instagram.com/vortexwindowtinting" target="_blank" rel="noopener" class="btn btn-ghost">Instagram</a>
+      </div>
+    </div>
+
+    <div class="visit-map">
+      <iframe
+        title="Map to Vortex Window Tint, 569 Leisure St, Livermore, CA"
+        src="https://www.google.com/maps?q=569+Leisure+St,+Livermore,+CA+94551&output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= FINAL CTA ============================= -->
+<section class="final-cta">
+  <div class="container">
+    <h2>Ready to tint? Let's get you booked.</h2>
+    <p>Fast, friendly, and backed by a lifetime warranty. Call now or stop by the shop.</p>
+    <div class="final-cta-btns">
+      <a href="tel:+16264262686" class="btn btn-call btn-lg">📞 (626) 426-2686</a>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=569%20Leisure%20St%2C%20Livermore%2C%20CA%2094551" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="images/logo.png" alt="Vortex Window Tint" class="footer-logo" />
+      <p>Woman-owned auto window tint &amp; paint protection studio in Livermore, CA.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="tel:+16264262686">(626) 426-2686</a>
+      <a href="mailto:contactvortexwindowtint@gmail.com">contactvortexwindowtint@gmail.com</a>
+      <a href="https://www.instagram.com/vortexwindowtinting" target="_blank" rel="noopener">@vortexwindowtinting</a>
+    </div>
+    <div class="footer-col">
+      <h4>Visit</h4>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=569%20Leisure%20St%2C%20Livermore%2C%20CA%2094551" target="_blank" rel="noopener">569 Leisure St<br />Livermore, CA 94551</a>
+      <span>Open 7 days a week</span>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <span>© <span id="year"></span> Vortex Window Tint LLC. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== Sticky mobile call bar (shows only on phones, drives calls) ===== -->
+<a href="tel:+16264262686" class="mobile-callbar">
+  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z"/></svg>
+  Tap to Call — (626) 426-2686
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
